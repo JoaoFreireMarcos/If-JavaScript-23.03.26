@@ -1,0 +1,69 @@
+------------------------------------------------------------------------------------------------------------------------------------
+If é usada quando é necessário criar uma condição para indicar qual tarefa será executada.
+Exemplo: Um programa que calcula a média de um aluno e exibe se o aluno foi aprovado ou reprovado, as etapas de entrada de dados
+(leitura das notas) e processamento (cálculo das médias) são as mesmas. A condição será utilizada apenas na saída, para mostrar a
+mensagem "Você foi aprovado!" ou "Você foi reprovado".
+------------------------------------------------------------------------------------------------------------------------------------
+If...Else
+Sintaxe:
+//condição simples
+if(condição){
+    comandos;
+}
+//define uma condição if...else
+if (condição){
+    comandos V;
+} else {
+    comandos F;
+}
+//define múltiplas condições
+if(condição 1){
+    comandos1;
+} else if(condição 2){
+    comandos2;
+} else {
+    comandos3;
+}
+------------------------------------------------------------------------------------------------------------------------------------
+Operadores Relacionais
+== - igual a 
+<  - maior que
+>  - menor que
+<= - maior ou igual a 
+>= - menor ou igual a
+!= - diferente de
+------------------------------------------------------------------------------------------------------------------------------------
+Operadores Lógicos - Quando temos duas situações e queremos testar o intervalo entre elas.
+
+Exemplo: Um cliente quer um carro da cor azul ou cinza; O preço do carro deve ser inferior a R$ 20.000,00 e o ano maior ou igual a 2010
+
+!  - Not(não) => inverte o resultado de uma comparação
+&& - And(e)   => retorna verdadeiro quando todas as comparações forem verdadeiras
+|| - Or(ou)   => retorna verdadeiro se, no mínimo, uma das comparações forem verdadeira
+
+|TABELA VERDADE DO And|
+|---------------------|
+|p q p&&q             |
+|V V   V              |
+|V F   F              |
+|F V   F              |
+|F F   F              |
+
+TABELA VERDADE DO Or
+
+|TABELA VERDADE DO Or |
+|---------------------|
+|p q p||q             |
+|V V   V              |
+|V F   V              |
+|F V   V              |
+|F F   F              |
+
+|TABELA VERDADE DO Not|
+|---------------------|
+|p not q              |
+|V   F                |
+|F   V                |
+
+
+

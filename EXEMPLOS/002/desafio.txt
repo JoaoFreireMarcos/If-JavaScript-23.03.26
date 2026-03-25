@@ -1,0 +1,1 @@
+Faça um programa em JS onde o usúario digite um número inteiro e ele retorna se o número é par ou se ele é impar
